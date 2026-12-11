@@ -429,7 +429,8 @@ v1.10 新增 `LayersTest` 9 例（16 位站点码还原、观测时效跨零点�
 
 **未上机验证**：本机没有模拟器也没有真机，返回键 / 手势返回是否只退到云图页、华东拼图在手机上的实际观感、资讯图放大后的手感，都需要装到手机上确认。
 
-**发布侧**：PENDING_PUBLISH
+**发布侧（已完成，115 浏览器网页操作）**：Release `v1.45`（tag `v1.45`、Target `main`、title `WeatherCN v1.45`、label `Latest`）资产 `weathercn-1.45.apk` **2,073,973 B** 已上传，直链 HEAD 回读 200 / `Content-Length: 2073973`；仓库根目录同名 APK 经 Upload files 表单提交到 main（commit `f9a6417`，raw 回读 200 / 2,073,973 B），作 CDN 备用下载点；`update.json` 同样用 Upload 表单整段覆盖（commit `aaa738b`），`raw.githubusercontent.com` 回读 vc=47 / vn=1.45 / size=2073973 / sha256 `435af36…88df7`，`cdn.jsdelivr.net/gh/bxwy2026/bxwy/weathercn-1.45.apk` 回读 200 / 2,073,973 B。文档同步：`README.md`（commit `82102f3`）与 `docs/气象中国_开发需求与版本记录.md`（commit `70c9926`）上传后与本地逐字节比对 sha256 一致。
+发布过程中有两处处置：一是 115 浏览器的 GitHub 登录态已过期（页面跳 Sign in），请用户在浏览器里重新登录后继续；二是 `update.json` 的网页编辑器一直停在 `Loading editor`、提交按钮不可用（v1.44 也是同一处卡住），改用 Upload files 表单覆盖写 main 成功。
 
 ### v1.44 变更记录（当月逐日实况 · 全国舒适度图 · 新版本提示条 · 已发布 GitHub）
 
